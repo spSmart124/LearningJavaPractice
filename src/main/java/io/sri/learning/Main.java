@@ -5,6 +5,10 @@ package io.sri.learning;
 public class Main {
     public static void main(String[] args) {
 //        MyArrayList.showThisClassMethodsExample();
-        MyLinkedList.showThisClassMethodsExample();
+//        MyLinkedList.showThisClassMethodsExample();
+//        MySort.showSortMethodExample();
+//        MyHashMap.showThisClassMethodsExample();
+//        MyIterator.showThisClassMethodsExample();
+        MyRegex.showThisClassMethodsExample();
     }
 }
